@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Android validation builds
 on:
   push:
     branches: [ "main" ]
@@ -19,16 +19,18 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+          gradle-version: '8.11.1'
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: platform-tools platforms;android-35 build-tools;35.0.0
-      - name: Build debug APK
-        run: gradle assembleDebug
-      - name: Upload APK
+          packages: platform-tools platforms;android-36 build-tools;36.0.0
+      - name: Build debug APK and unsigned release bundle
+        run: gradle assembleDebug bundleRelease
+      - name: Upload validation artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: CartoonAI-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: CartoonAI-validation-builds
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
