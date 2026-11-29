@@ -3,28 +3,32 @@
 ## App name
 CartoonAI
 
-## Short description (80 characters max)
-Turn your photos into colorful cartoon, anime and comic-style pictures.
+## Short description
+Turn photos into colorful art with on-device AI style transfer.
 
 ## Full description
-Give your photos a creative makeover with CartoonAI.
+Give your photos a creative artistic makeover with CartoonAI.
 
-Choose a picture from your device, select a visual style and adjust the effect to create a colorful illustrated look.
+Choose a picture from your device, select a neural art style and create a stylized image directly on your phone.
 
 FEATURES
-- Cartoon, anime, comic and sketch-inspired filters
-- Adjustable effect strength and color saturation
+- On-device neural style transfer
+- Four artistic styles: Candy, Mosaic, Rain Princess and Udnie
+- Additional cartoon, anime, comic and sketch-inspired filters
+- Adjustable effect strength and color saturation for local filters
 - Save edited images to your gallery
-- Image processing happens on your device in the current version
+
+PRIVACY
+Your photos stay on your device. AI model files are downloaded once from Hugging Face; photo processing itself happens locally and images are not uploaded to our servers.
 
 IMPORTANT
-CartoonAI currently uses on-device artistic filters. Generative cloud AI image transformation is not included in this release.
+The AI feature applies artistic style transfer. It does not generate a new face or guarantee a Pixar/anime character transformation. AI model output is currently square.
 
 ## Suggested category
 Photography
 
 ## Suggested tags
-photo editor, cartoon filter, anime filter, comic effect, photo effects
+photo editor, AI art, style transfer, cartoon filter, anime filter, photo effects
 
 ## Store assets still required
 - 512 × 512 px app icon
@@ -32,6 +36,6 @@ photo editor, cartoon filter, anime filter, comic effect, photo effects
 - At least 2 phone screenshots; preferably 4–8
 - Support email and public privacy policy URL
 - Content rating questionnaire
-- Data safety form completed to match the actual app and SDK behavior
+- Data safety form completed to match the actual app, model download and SDK behavior
 
-Do not submit this draft until screenshots are captured from the actual release build and all declarations are checked against the final app.
+Do not submit until the AI workflow is tested on physical devices and the claims above are confirmed against the release build.
