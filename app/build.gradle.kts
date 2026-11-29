@@ -5,13 +5,13 @@ plugins {
 }
 android {
     namespace = "com.cartoonai.editor"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.cartoonai.editor"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
     }
     buildFeatures { compose = true }
     compileOptions {
